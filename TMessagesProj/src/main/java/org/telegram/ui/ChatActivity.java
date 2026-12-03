@@ -1910,7 +1910,7 @@ public class ChatActivity extends BaseFragment implements
     private final static int chat_menu_topic_create = 73;
     private final static int chat_menu_topics_panel = 75;
 
-    private final static int media_spoiler = 75;
+    private final static int media_spoiler = 76;
 
     private final static int id_chat_compose_panel = 1000;
 
